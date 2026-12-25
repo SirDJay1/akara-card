@@ -1,0 +1,11 @@
+{
+  "contracts": [
+    {
+      "name": "AkaraCard503a",
+      "args": {
+        "gd_": "${GOODDOLLAR}",
+        "publisher_": "${DEPLOYER}"
+      }
+    }
+  ]
+}
